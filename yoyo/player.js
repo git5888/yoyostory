@@ -8,6 +8,7 @@ const categoryButtons = Array.from(document.querySelectorAll('[data-category]'))
 const categoryPanels = Array.from(document.querySelectorAll('[data-category-panel]'));
 const lastCollections = { bedtime: 'logic', english: 'market' };
 const collectionTitles = {
+  memories: '亲子回忆',
   talk: '悠悠，有话告诉爸爸',
   nursery: '宝宝儿歌',
   market: '果蔬超市学英语',
